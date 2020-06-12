@@ -1,0 +1,1 @@
+In [the branches](https://github.com/scOwez/superconf/branches) there is a main `master` branch that contains the edge version of superconf that should be runnable but just normally not released to crates.io. The other main branches are the `x.x.x` ones, indicating old archived releases.
